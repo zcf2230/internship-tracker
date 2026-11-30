@@ -1,256 +1,658 @@
 {
- "checkedAt": "2026-11-29T10:49:52.615Z",
+ "checkedAt": "2026-11-30T12:04:15.516Z",
  "summary": {
   "total": 567,
-  "ok": 526,
-  "warn": 24,
-  "bad": 17
+  "ok": 459,
+  "warn": 90,
+  "bad": 18
  },
  "entries": {
-  "banks-4": {
+  "funds-5": {
    "s": "warn",
    "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "banks-1": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "banks-3": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "banks-4": {
+   "s": "warn",
+   "f": 2,
    "first": "2026-11-29",
+   "why": "ETIMEDOUT"
+  },
+  "banks-11": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ECONNREFUSED"
+  },
+  "banks-22": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "big4-14": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "dachang-13": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "ETIMEDOUT"
   },
   "dachang-18": {
    "s": "bad",
-   "f": 36,
+   "f": 37,
    "first": "2026-10-25",
    "why": "ECONNRESET"
   },
-  "funds-10": {
+  "region-2": {
    "s": "warn",
    "f": 1,
-   "first": "2026-11-29",
-   "why": "超时"
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
   },
   "region-4": {
    "s": "bad",
-   "f": 19,
+   "f": 20,
    "first": "2026-11-11",
+   "why": "ETIMEDOUT"
+  },
+  "region-6": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "region-3": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "region-9": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "ETIMEDOUT"
   },
   "region-12": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
    "why": "ETIMEDOUT"
   },
   "brokers2-1": {
    "s": "bad",
-   "f": 36,
+   "f": 37,
    "first": "2026-10-25",
+   "why": "ETIMEDOUT"
+  },
+  "brokers2-3": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "ETIMEDOUT"
   },
   "brokers2-4": {
    "s": "bad",
-   "f": 32,
+   "f": 33,
    "first": "2026-10-29",
    "why": "ETIMEDOUT"
   },
   "big4-10": {
    "s": "bad",
-   "f": 36,
+   "f": 37,
    "first": "2026-10-25",
    "why": "超时"
   },
   "big4-12": {
    "s": "bad",
-   "f": 44,
+   "f": 45,
    "first": "2026-10-17",
    "why": "超时"
   },
-  "soe-0": {
-   "s": "bad",
-   "f": 14,
-   "first": "2026-11-16",
+  "soe-1": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "ETIMEDOUT"
   },
   "smallbeauty-189": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
    "why": "ETIMEDOUT"
   },
-  "smallbeauty-196": {
+  "smallbeauty-192": {
    "s": "warn",
-   "f": 2,
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-186": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-193": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "soe-0": {
+   "s": "bad",
+   "f": 15,
+   "first": "2026-11-16",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-196": {
+   "s": "bad",
+   "f": 3,
    "first": "2026-11-28",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-200": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-212": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "ETIMEDOUT"
   },
   "smallbeauty-236": {
    "s": "bad",
-   "f": 36,
+   "f": 37,
    "first": "2026-10-25",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-240": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-241": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "ETIMEDOUT"
   },
   "smallbeauty-245": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-251": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-250": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "tech-3": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "超时"
+  },
+  "smallbeauty-315": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "ETIMEDOUT"
   },
   "soe-10": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
    "why": "超时"
   },
+  "smallbeauty-356": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-419": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-464": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-467": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
   "smallbeauty-463": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
    "why": "ETIMEDOUT"
   },
-  "smallbeauty-497": {
+  "smallbeauty-475": {
    "s": "warn",
    "f": 1,
-   "first": "2026-11-29",
+   "first": "2026-11-30",
    "why": "ETIMEDOUT"
   },
-  "smallbeauty-509": {
+  "smallbeauty-507": {
    "s": "warn",
    "f": 1,
-   "first": "2026-11-29",
-   "why": "EAI_AGAIN"
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "smallbeauty-510": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-0": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
   },
   "more-10": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
+   "why": "ETIMEDOUT"
+  },
+  "more-13": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-16": {
+   "s": "bad",
+   "f": 38,
+   "first": "2026-10-24",
+   "why": "ETIMEDOUT"
+  },
+  "more-20": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "ETIMEDOUT"
   },
   "smallbeauty-272": {
    "s": "bad",
-   "f": 36,
+   "f": 37,
    "first": "2026-10-25",
    "why": "超时"
   },
-  "more-16": {
-   "s": "bad",
-   "f": 37,
-   "first": "2026-10-24",
-   "why": "ECONNREFUSED"
+  "more-24": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
   },
   "more-26": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
    "why": "ETIMEDOUT"
   },
   "more-30": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
    "why": "ETIMEDOUT"
   },
   "more-40": {
    "s": "bad",
-   "f": 36,
+   "f": 37,
    "first": "2026-10-25",
    "why": "ETIMEDOUT"
   },
   "more-33": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
    "why": "ETIMEDOUT"
   },
   "more-41": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
    "why": "ETIMEDOUT"
   },
   "more-46": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
+   "why": "ETIMEDOUT"
+  },
+  "more-56": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-71": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "ETIMEDOUT"
   },
   "more-78": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
    "why": "ETIMEDOUT"
+  },
+  "more-82": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-81": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ECONNRESET"
   },
   "more-84": {
    "s": "warn",
-   "f": 1,
-   "first": "2026-11-29",
-   "why": "ECONNRESET"
-  },
-  "more-92": {
-   "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
    "why": "ETIMEDOUT"
   },
-  "more-95": {
+  "more-90": {
    "s": "warn",
    "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-92": {
+   "s": "warn",
+   "f": 2,
    "first": "2026-11-29",
-   "why": "超时"
+   "why": "ETIMEDOUT"
+  },
+  "more-97": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-94": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-102": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-104": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ECONNRESET"
+  },
+  "more-108": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-107": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-116": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-118": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-115": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-114": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-140": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-190": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-197": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-214": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-215": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
   },
   "more-120": {
    "s": "bad",
-   "f": 36,
+   "f": 37,
    "first": "2026-10-25",
    "why": "超时"
   },
-  "more-178": {
+  "more-177": {
+   "s": "bad",
+   "f": 27,
+   "first": "2026-11-04",
+   "why": "ETIMEDOUT"
+  },
+  "more-189": {
+   "s": "warn",
+   "f": 2,
+   "first": "2026-11-29",
+   "why": "超时"
+  },
+  "more-202": {
    "s": "warn",
    "f": 1,
-   "first": "2026-11-29",
+   "first": "2026-11-30",
+   "why": "超时"
+  },
+  "more-212": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "超时"
   },
   "more-273": {
    "s": "bad",
-   "f": 10,
+   "f": 11,
    "first": "2026-11-20",
    "why": "ETIMEDOUT"
   },
   "more-277": {
    "s": "bad",
-   "f": 37,
+   "f": 38,
    "first": "2026-10-24",
+   "why": "ETIMEDOUT"
+  },
+  "more-280": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-281": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-279": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "ETIMEDOUT"
   },
   "more-284": {
    "s": "bad",
-   "f": 36,
+   "f": 37,
    "first": "2026-10-25",
+   "why": "ECONNRESET"
+  },
+  "more-290": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-288": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-269": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "ECONNRESET"
   },
   "more-294": {
    "s": "warn",
-   "f": 1,
+   "f": 2,
    "first": "2026-11-29",
    "why": "ETIMEDOUT"
   },
-  "more-177": {
-   "s": "bad",
-   "f": 26,
-   "first": "2026-11-04",
-   "why": "超时"
+  "more-299": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-298": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
   },
   "more-302": {
    "s": "bad",
-   "f": 3,
+   "f": 4,
    "first": "2026-11-27",
    "why": "ECONNRESET"
   },
-  "more-259": {
+  "more-306": {
    "s": "warn",
    "f": 1,
-   "first": "2026-11-29",
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-316": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-319": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-322": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-323": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-324": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
+   "why": "ETIMEDOUT"
+  },
+  "more-304": {
+   "s": "warn",
+   "f": 1,
+   "first": "2026-11-30",
    "why": "超时"
   },
-  "more-189": {
+  "more-297": {
    "s": "warn",
    "f": 1,
-   "first": "2026-11-29",
+   "first": "2026-11-30",
    "why": "超时"
   }
  }
